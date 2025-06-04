@@ -5,7 +5,7 @@ This main `AI-MBL-2025` repository is a "super repository", holding each individ
 - **Exercise Repository**: `boot`, `intro_dl`, `intro_ml`, etc. Those are the repositories for the individual exercises.
 - **Super Repository**: `DL-MBL-2021`, `DL-MBL-2022`, etc. This is a collection of references to specific versions of the exercises used in that year.
 
-You can work on your specific exercise directly in the submodule (e.g., [[this repository](https://github.com/ai-mbl/intro_dl)](https://github.com/ai-mbl/intro_dl) for the Intro to DL exercise). You don't even have to check out this super repository for that.
+You can work on your specific exercise directly in the submodule (e.g., [this repository](https://github.com/ai-mbl/intro_dl) for the Intro to DL exercise). You don't even have to check out this super repository for that.
 
 Once you are happy with your exercise, **push your changes to the master branch of the exercise** (i.e., `git push` from the exercise repository).
 
@@ -29,7 +29,7 @@ Each exercise should contain at least three files:
 - `setup.sh` is a bash script to run all setup tasks needed to use the notebook, e.g. create environment, pip installs, data download, data extraction, etc. Please comment the script so that students can understand what you did. Additionally the first cell of your notebook should recap what happened in the setup script.
     - Reactivate base environment at the end of the script.
 
-We have set up an [[example repo](https://github.com/dlmbl/example-exercise)](https://github.com/dlmbl/example-exercise) with the minimal files you need for your exercise.
+We have set up an [example repo](https://github.com/ai-mbl/example-exercise) with the minimal files you need for your exercise.
 
 Feel free to commit additional material to the exercise repositories, for example the lecture slides that accompany the exercise.
 
@@ -58,7 +58,7 @@ Convert your `solution.py` file to a notebook using nbconvert to remove “task�
 
 Generate the exercise version of the notebook using `nbconvert` to clear outputs and remove “solution” cells
 
-Check out the [[example repo](https://github.com/dlmbl/example-exercise)](https://github.com/dlmbl/example-exercise) that contains bash scripts to execute this workflow.
+Check out the [example repo](https://github.com/ai-mbl/example-exercise) that contains bash scripts to execute this workflow.
 
 ### Guidelines
 
@@ -111,6 +111,6 @@ Blah blah blah
 
 ```
 
-See this [[notebook](https://github.com/dlmbl/example-exercise/blob/main/exercise.ipynb)](https://github.com/dlmbl/example-exercise/blob/main/exercise.ipynb) for examples of how to use colored cells.
+See this [notebook](https://github.com/ai-mbl/example-exercise/blob/main/exercise.ipynb) for examples of how to use colored cells.
 
-Fun extra reading: [[Make Your Notebooks Look Better](https://www.kaggle.com/code/alejopaullier/make-your-notebooks-look-better)](https://www.kaggle.com/code/alejopaullier/make-your-notebooks-look-better)
+Fun extra reading: [Make Your Notebooks Look Better](https://www.kaggle.com/code/alejopaullier/make-your-notebooks-look-better)
