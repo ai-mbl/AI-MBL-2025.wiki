@@ -50,7 +50,7 @@ Feel free to commit additional material to the exercise repositories, for exampl
 
 These are our recommendations for a workflow for writing exercise notebooks, but they are in no way required.
 
-Write your solution in a python file, e.g. `solution.py` using one of the [[formats](https://jupytext.readthedocs.io/en/latest/formats.html#notebooks-as-scripts)](https://jupytext.readthedocs.io/en/latest/formats.html#notebooks-as-scripts) that `jupytext` supports for notebooks
+Write your solution in a python file, e.g. `solution.py` using one of the [formats](https://jupytext.readthedocs.io/en/latest/formats.html#notebooks-as-scripts) that `jupytext` supports for notebooks
 
 Solution cells are tagged with “solution” so that they can selectively be removed later in order to generate the exercise notebook
 
