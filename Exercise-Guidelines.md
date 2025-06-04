@@ -5,7 +5,7 @@ This main `AI-MBL-2025` repository is a "super repository", holding each individ
 - **Exercise Repository**: `boot`, `intro_dl`, `intro_ml`, etc. Those are the repositories for the individual exercises.
 - **Super Repository**: `DL-MBL-2021`, `DL-MBL-2022`, etc. This is a collection of references to specific versions of the exercises used in that year.
 
-You can work on your specific exercise directly in the submodule (e.g., [[this repository](https://github.com/dlmbl/intro_dl)](https://github.com/dlmbl/intro_dl) for the Intro to DL exercise). You don't even have to check out this super repository for that.
+You can work on your specific exercise directly in the submodule (e.g., [[this repository](https://github.com/ai-mbl/intro_dl)](https://github.com/ai-mbl/intro_dl) for the Intro to DL exercise). You don't even have to check out this super repository for that.
 
 Once you are happy with your exercise, **push your changes to the master branch of the exercise** (i.e., `git push` from the exercise repository).
 
